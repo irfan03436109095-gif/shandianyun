@@ -5,14 +5,15 @@
 
 
 
+
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>机场连接失败怎么办？节点超时与代理设置排查｜闪电云</title>
-<meta name="description" content="机场连接失败、节点超时或有节点却不能上网？按六步清单核对网络、账户、订阅更新和系统代理，区分 DNS 问题并整理脱敏反馈。">
+<meta name="description" content="机场连接失败、节点超时或有节点却打不开网页怎么办？依次检查基础网络、账户额度与有效期、订阅获取与解析、核心和系统代理入口，再区分节点握手、DNS 路径及目标服务故障。按每次只改变一个条件的方式测试，查看服务公告并整理脱敏报错反馈。">
 <meta name="keywords" content="机场连接失败,节点超时,有节点不能上网,系统代理排查">
 <meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="https://www.shandianyun.org/posts/airport-connection-failure-checklist/">
 <meta property="og:title" content="机场连接失败怎么办？节点超时与代理设置排查｜闪电云">
-<meta property="og:description" content="机场连接失败、节点超时或有节点却不能上网？按六步清单核对网络、账户、订阅更新和系统代理，区分 DNS 问题并整理脱敏反馈。">
+<meta property="og:description" content="机场连接失败、节点超时或有节点却打不开网页怎么办？依次检查基础网络、账户额度与有效期、订阅获取与解析、核心和系统代理入口，再区分节点握手、DNS 路径及目标服务故障。按每次只改变一个条件的方式测试，查看服务公告并整理脱敏报错反馈。">
 <meta property="og:url" content="https://www.shandianyun.org/posts/airport-connection-failure-checklist/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="闪电云｜机场推荐">
@@ -20,9 +21,9 @@
 <meta property="og:image" content="https://www.shandianyun.org/assets/media/abd6fea2-f623-4a3e-acc2-ffd5fd6b30c1.png"><meta property="og:image:alt" content="机场连接失败怎么办？节点超时与代理设置排查">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="机场连接失败怎么办？节点超时与代理设置排查｜闪电云">
-<meta name="twitter:description" content="机场连接失败、节点超时或有节点却不能上网？按六步清单核对网络、账户、订阅更新和系统代理，区分 DNS 问题并整理脱敏反馈。">
+<meta name="twitter:description" content="机场连接失败、节点超时或有节点却打不开网页怎么办？依次检查基础网络、账户额度与有效期、订阅获取与解析、核心和系统代理入口，再区分节点握手、DNS 路径及目标服务故障。按每次只改变一个条件的方式测试，查看服务公告并整理脱敏报错反馈。">
 <meta name="twitter:image" content="https://www.shandianyun.org/assets/media/abd6fea2-f623-4a3e-acc2-ffd5fd6b30c1.png"><meta name="twitter:image:alt" content="机场连接失败怎么办？节点超时与代理设置排查">
-<meta name="author" content="闪电云"><meta property="article:published_time" content="2026-10-04T00:25:14&#43;08:00"><meta property="article:modified_time" content="2026-10-29T23:49:30&#43;08:00"><meta property="article:tag" content="隐私保护"><meta property="article:tag" content="故障排查">
+<meta name="author" content="闪电云"><meta property="article:published_time" content="2026-10-04T00:25:14&#43;08:00"><meta property="article:modified_time" content="2026-12-05T19:58:39&#43;08:00"><meta property="article:tag" content="隐私保护"><meta property="article:tag" content="故障排查">
 
 <script type="application/ld+json">
 {
@@ -33,11 +34,11 @@
       "@id": "https:\/\/www.shandianyun.org\/posts\/airport-connection-failure-checklist\/#article",
       "url": "https:\/\/www.shandianyun.org\/posts\/airport-connection-failure-checklist\/",
       "headline": "机场连接失败怎么办？节点超时与代理设置排查",
-      "description": "机场连接失败、节点超时或有节点却不能上网？按六步清单核对网络、账户、订阅更新和系统代理，区分 DNS 问题并整理脱敏反馈。",
+      "description": "机场连接失败、节点超时或有节点却打不开网页怎么办？依次检查基础网络、账户额度与有效期、订阅获取与解析、核心和系统代理入口，再区分节点握手、DNS 路径及目标服务故障。按每次只改变一个条件的方式测试，查看服务公告并整理脱敏报错反馈。",
       "inLanguage": "zh-CN",
       "author": {"@type": "Person", "name": "闪电云"},
       "datePublished": "2026-10-04T00:25:14\u002b08:00",
-      "dateModified": "2026-10-29T23:49:30\u002b08:00",
+      "dateModified": "2026-12-05T19:58:39\u002b08:00",
       "image": ["https:\/\/www.shandianyun.org\/assets\/media\/abd6fea2-f623-4a3e-acc2-ffd5fd6b30c1.png"],
       "mainEntityOfPage": {"@type": "WebPage", "@id": "https:\/\/www.shandianyun.org\/posts\/airport-connection-failure-checklist\/"}
     },

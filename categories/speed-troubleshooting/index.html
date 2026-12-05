@@ -5,25 +5,28 @@
 
 
 
+
+
+
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>测速与排障｜闪电云</title>
-<meta name="description" content="节点性能测试、DNS 解析和连接故障的实用排查方法。">
+<title>机场节点测速与连接排障：延迟、断线、DNS 和 IPv6 检查｜闪电云</title>
+<meta name="description" content="闪电云测速与排障指南，围绕机场节点延迟、吞吐、丢包及网络连接故障，介绍相同条件下的测速比较与结果记录方法。提供订阅更新后节点消失、锁屏断线、节点超时、DNS 与 IPv6 等故障的分步检查，强调先验证实际连接再判断原因。">
 <meta name="keywords" content="测速与排障">
 <meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="https://www.shandianyun.org/categories/speed-troubleshooting/">
-<meta property="og:title" content="测速与排障｜闪电云">
-<meta property="og:description" content="节点性能测试、DNS 解析和连接故障的实用排查方法。">
+<meta property="og:title" content="机场节点测速与连接排障：延迟、断线、DNS 和 IPv6 检查｜闪电云">
+<meta property="og:description" content="闪电云测速与排障指南，围绕机场节点延迟、吞吐、丢包及网络连接故障，介绍相同条件下的测速比较与结果记录方法。提供订阅更新后节点消失、锁屏断线、节点超时、DNS 与 IPv6 等故障的分步检查，强调先验证实际连接再判断原因。">
 <meta property="og:url" content="https://www.shandianyun.org/categories/speed-troubleshooting/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="闪电云｜机场推荐">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="https://www.shandianyun.org/assets/media/bf8cc2b5-6927-40a4-813f-ec99c7a8e5e8.webp"><meta property="og:image:alt" content="闪电云｜机场推荐">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="测速与排障｜闪电云">
-<meta name="twitter:description" content="节点性能测试、DNS 解析和连接故障的实用排查方法。">
+<meta name="twitter:title" content="机场节点测速与连接排障：延迟、断线、DNS 和 IPv6 检查｜闪电云">
+<meta name="twitter:description" content="闪电云测速与排障指南，围绕机场节点延迟、吞吐、丢包及网络连接故障，介绍相同条件下的测速比较与结果记录方法。提供订阅更新后节点消失、锁屏断线、节点超时、DNS 与 IPv6 等故障的分步检查，强调先验证实际连接再判断原因。">
 <meta name="twitter:image" content="https://www.shandianyun.org/assets/media/bf8cc2b5-6927-40a4-813f-ec99c7a8e5e8.webp">
 
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://www.shandianyun.org/categories/speed-troubleshooting/#collection","@type":"CollectionPage","description":"节点性能测试、DNS 解析和连接故障的实用排查方法。","inLanguage":"zh-CN","mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","name":"安卓锁屏后机场连接断断续续？先核对电池限制与 VPN 状态","position":1,"url":"https://www.shandianyun.org/posts/android-screen-off-vpn-battery-check/"},{"@type":"ListItem","name":"Clash订阅更新后节点没了？分组、套餐权限与配置恢复这样查","position":2,"url":"https://www.shandianyun.org/posts/clash-nodes-missing-after-subscription-update/"},{"@type":"ListItem","name":"新手怎样看网络代理服务目录？把五项指标变成付款前后的检查步骤","position":3,"url":"https://www.shandianyun.org/posts/proxy-directory-beginner-purchase-checks/"},{"@type":"ListItem","name":"新手如何判断网络测速是否可信？一张表看延迟、丢包、时段和样本","position":4,"url":"https://www.shandianyun.org/posts/beginner-speedtest-credibility-record/"},{"@type":"ListItem","name":"机场跑路预警：5个危险信号与新手止损步骤","position":5,"url":"https://www.shandianyun.org/posts/airport-exit-risk-warning-and-response/"},{"@type":"ListItem","name":"机场连接失败怎么办？节点超时与代理设置排查","position":6,"url":"https://www.shandianyun.org/posts/airport-connection-failure-checklist/"},{"@type":"ListItem","name":"机场节点测速教程：正确比较延迟、吞吐、抖动与晚高峰表现","position":7,"url":"https://www.shandianyun.org/posts/airport-node-speed-latency-test-guide/"},{"@type":"ListItem","name":"节点在线却打不开网页？DNS、Fake-IP 与 IPv6 排查","position":8,"url":"https://www.shandianyun.org/posts/airport-dns-fake-ip-ipv6-troubleshooting/"}]},"name":"测速与排障","url":"https://www.shandianyun.org/categories/speed-troubleshooting/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://www.shandianyun.org/","name":"闪电云｜机场推荐","position":1},{"@type":"ListItem","item":"https://www.shandianyun.org/categories/speed-troubleshooting/","name":"测速与排障","position":2}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://www.shandianyun.org/categories/speed-troubleshooting/#collection","@type":"CollectionPage","description":"闪电云测速与排障指南，围绕机场节点延迟、吞吐、丢包及网络连接故障，介绍相同条件下的测速比较与结果记录方法。提供订阅更新后节点消失、锁屏断线、节点超时、DNS 与 IPv6 等故障的分步检查，强调先验证实际连接再判断原因。","inLanguage":"zh-CN","mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","name":"安卓锁屏后机场连接断断续续？先核对电池限制与 VPN 状态","position":1,"url":"https://www.shandianyun.org/posts/android-screen-off-vpn-battery-check/"},{"@type":"ListItem","name":"Clash订阅更新后节点没了？分组、套餐权限与配置恢复这样查","position":2,"url":"https://www.shandianyun.org/posts/clash-nodes-missing-after-subscription-update/"},{"@type":"ListItem","name":"新手怎样看网络代理服务目录？把五项指标变成付款前后的检查步骤","position":3,"url":"https://www.shandianyun.org/posts/proxy-directory-beginner-purchase-checks/"},{"@type":"ListItem","name":"新手如何判断网络测速是否可信？一张表看延迟、丢包、时段和样本","position":4,"url":"https://www.shandianyun.org/posts/beginner-speedtest-credibility-record/"},{"@type":"ListItem","name":"机场跑路预警：5个危险信号与新手止损步骤","position":5,"url":"https://www.shandianyun.org/posts/airport-exit-risk-warning-and-response/"},{"@type":"ListItem","name":"机场连接失败怎么办？节点超时与代理设置排查","position":6,"url":"https://www.shandianyun.org/posts/airport-connection-failure-checklist/"},{"@type":"ListItem","name":"机场节点测速教程：正确比较延迟、吞吐、抖动与晚高峰表现","position":7,"url":"https://www.shandianyun.org/posts/airport-node-speed-latency-test-guide/"},{"@type":"ListItem","name":"节点在线却打不开网页？DNS、Fake-IP 与 IPv6 排查","position":8,"url":"https://www.shandianyun.org/posts/airport-dns-fake-ip-ipv6-troubleshooting/"}]},"name":"测速与排障","url":"https://www.shandianyun.org/categories/speed-troubleshooting/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://www.shandianyun.org/","name":"闪电云｜机场推荐","position":1},{"@type":"ListItem","item":"https://www.shandianyun.org/categories/speed-troubleshooting/","name":"测速与排障","position":2}]}]}</script>
 
 <script>(()=>{let mode='light';try{const saved=localStorage.getItem('reader-theme');if(['system','light','dark'].includes(saved))mode=saved}catch{}const root=document.documentElement;root.dataset.colorMode=mode;root.classList.toggle('dark',mode==='dark'||(mode==='system'&&matchMedia('(prefers-color-scheme: dark)').matches))})();</script>
 <link rel="stylesheet" href="https://www.shandianyun.org/assets/theme/style.css">
@@ -64,7 +67,7 @@
 
 
 <div class="content-column">
-<header class="archive-header"><span class="silu-kicker">内容归档</span><h1>测速与排障</h1><p>节点性能测试、DNS 解析和连接故障的实用排查方法。</p></header>
+<header class="archive-header"><span class="silu-kicker">内容归档</span><h1>测速与排障</h1><p>闪电云测速与排障指南，围绕机场节点延迟、吞吐、丢包及网络连接故障，介绍相同条件下的测速比较与结果记录方法。提供订阅更新后节点消失、锁屏断线、节点超时、DNS 与 IPv6 等故障的分步检查，强调先验证实际连接再判断原因。</p></header>
 
 <section class="article-list" aria-label="文章列表">
 <article class="article-card has-cover">
