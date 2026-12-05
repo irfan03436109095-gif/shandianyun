@@ -339,7 +339,7 @@
 /* 套餐按服务方分行：FlyBit 四列，99吧三列。 */
 .silu-page .silu-plans .plan-grid { gap: 14px; }
 .silu-page .silu-plans .plan-grid-flybit { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-.silu-page .silu-plans .plan-grid-99ba { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.silu-page .silu-plans .plan-grid-99ba { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .silu-page .silu-plans .plan-card { padding: 21px 18px 18px; border-radius: 15px; }
 .silu-page .silu-plans .plan-featured { padding: 20px 17px 17px; }
 .silu-page .silu-plans .plan-tier { display: flex; align-items: center; gap: 8px; }
@@ -368,7 +368,7 @@
 .silu-page .silu-footer .footer-inner { width: 100%; justify-content: center; text-align: center; }
 
 @media (max-width: 980px) {
-  .silu-page .silu-plans .plan-grid-flybit { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .silu-page .silu-plans .plan-grid-flybit, .silu-page .silu-plans .plan-grid-99ba { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .silu-page .article-shell { display: flex; flex-direction: column; max-width: 840px; }
   .silu-page .article-shell > .breadcrumbs { order: 1; }
   .silu-page .article-shell > article { order: 2; }
