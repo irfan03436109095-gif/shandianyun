@@ -8,22 +8,22 @@
 
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>v2rayNG 安卓教程：订阅导入、VPN 授权与后台断连｜闪电云</title>
-<meta name="description" content="v2rayNG 安卓手机怎么导入订阅、更新节点并开启连接？说明首次 VPN 授权和联网验证，排查锁屏断连、网络切换与后台限制。">
-<meta name="keywords" content="v2rayNG教程,v2rayNG导入订阅,安卓机场订阅,v2rayNG后台断连">
+<title>v2rayNG 安卓教程：订阅导入、分应用代理与后台断连排查｜闪电云</title>
+<meta name="description" content="v2rayNG 怎么导入订阅、只代理指定 App？对照分应用代理与绕行模式的勾选规则，重连后验证应用名单，并排查授权、锁屏和切网断连。">
+<meta name="keywords" content="v2rayNG教程,v2rayNG导入订阅,安卓机场订阅,v2rayNG后台断连,v2rayNG 分应用代理,v2rayNG 绕行模式">
 <meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="https://www.shandianyun.org/posts/v2rayng-android-subscription-tutorial/">
-<meta property="og:title" content="v2rayNG 安卓教程：订阅导入、VPN 授权与后台断连｜闪电云">
-<meta property="og:description" content="v2rayNG 安卓手机怎么导入订阅、更新节点并开启连接？说明首次 VPN 授权和联网验证，排查锁屏断连、网络切换与后台限制。">
+<meta property="og:title" content="v2rayNG 安卓教程：订阅导入、分应用代理与后台断连排查｜闪电云">
+<meta property="og:description" content="v2rayNG 怎么导入订阅、只代理指定 App？对照分应用代理与绕行模式的勾选规则，重连后验证应用名单，并排查授权、锁屏和切网断连。">
 <meta property="og:url" content="https://www.shandianyun.org/posts/v2rayng-android-subscription-tutorial/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="闪电云｜机场推荐">
 <meta property="og:locale" content="zh_CN">
-<meta property="og:image" content="https://www.shandianyun.org/assets/media/0e29d086-e11d-4c82-839d-8070595a48a3.png"><meta property="og:image:alt" content="v2rayNG 安卓教程：订阅导入、VPN 授权与后台断连">
+<meta property="og:image" content="https://www.shandianyun.org/assets/media/0e29d086-e11d-4c82-839d-8070595a48a3.png"><meta property="og:image:alt" content="v2rayNG 安卓教程：订阅导入、分应用代理与后台断连排查">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="v2rayNG 安卓教程：订阅导入、VPN 授权与后台断连｜闪电云">
-<meta name="twitter:description" content="v2rayNG 安卓手机怎么导入订阅、更新节点并开启连接？说明首次 VPN 授权和联网验证，排查锁屏断连、网络切换与后台限制。">
-<meta name="twitter:image" content="https://www.shandianyun.org/assets/media/0e29d086-e11d-4c82-839d-8070595a48a3.png"><meta name="twitter:image:alt" content="v2rayNG 安卓教程：订阅导入、VPN 授权与后台断连">
-<meta name="author" content="闪电云"><meta property="article:published_time" content="2026-10-04T00:25:14&#43;08:00"><meta property="article:modified_time" content="2026-10-29T23:49:47&#43;08:00"><meta property="article:tag" content="订阅管理"><meta property="article:tag" content="v2rayNG">
+<meta name="twitter:title" content="v2rayNG 安卓教程：订阅导入、分应用代理与后台断连排查｜闪电云">
+<meta name="twitter:description" content="v2rayNG 怎么导入订阅、只代理指定 App？对照分应用代理与绕行模式的勾选规则，重连后验证应用名单，并排查授权、锁屏和切网断连。">
+<meta name="twitter:image" content="https://www.shandianyun.org/assets/media/0e29d086-e11d-4c82-839d-8070595a48a3.png"><meta name="twitter:image:alt" content="v2rayNG 安卓教程：订阅导入、分应用代理与后台断连排查">
+<meta name="author" content="闪电云"><meta property="article:published_time" content="2026-10-04T00:25:14&#43;08:00"><meta property="article:modified_time" content="2026-12-10T00:28:36&#43;08:00"><meta property="article:tag" content="订阅管理"><meta property="article:tag" content="v2rayNG">
 
 <script type="application/ld+json">
 {
@@ -33,18 +33,18 @@
       "@type": "BlogPosting",
       "@id": "https:\/\/www.shandianyun.org\/posts\/v2rayng-android-subscription-tutorial\/#article",
       "url": "https:\/\/www.shandianyun.org\/posts\/v2rayng-android-subscription-tutorial\/",
-      "headline": "v2rayNG 安卓教程：订阅导入、VPN 授权与后台断连",
-      "description": "v2rayNG 安卓手机怎么导入订阅、更新节点并开启连接？说明首次 VPN 授权和联网验证，排查锁屏断连、网络切换与后台限制。",
+      "headline": "v2rayNG 安卓教程：订阅导入、分应用代理与后台断连排查",
+      "description": "v2rayNG 怎么导入订阅、只代理指定 App？对照分应用代理与绕行模式的勾选规则，重连后验证应用名单，并排查授权、锁屏和切网断连。",
       "inLanguage": "zh-CN",
       "author": {"@type": "Person", "name": "闪电云"},
       "datePublished": "2026-10-04T00:25:14\u002b08:00",
-      "dateModified": "2026-10-29T23:49:47\u002b08:00",
+      "dateModified": "2026-12-10T00:28:36\u002b08:00",
       "image": ["https:\/\/www.shandianyun.org\/assets\/media\/0e29d086-e11d-4c82-839d-8070595a48a3.png"],
       "mainEntityOfPage": {"@type": "WebPage", "@id": "https:\/\/www.shandianyun.org\/posts\/v2rayng-android-subscription-tutorial\/"}
     },
     {
       "@type": "BreadcrumbList",
-      "itemListElement": [{"@type": "ListItem", "position": 1, "name": "闪电云｜机场推荐", "item": "https:\/\/www.shandianyun.org\/"}, {"@type": "ListItem", "position": 2, "name": "v2rayNG 安卓教程：订阅导入、VPN 授权与后台断连", "item": "https:\/\/www.shandianyun.org\/posts\/v2rayng-android-subscription-tutorial\/"}]
+      "itemListElement": [{"@type": "ListItem", "position": 1, "name": "闪电云｜机场推荐", "item": "https:\/\/www.shandianyun.org\/"}, {"@type": "ListItem", "position": 2, "name": "v2rayNG 安卓教程：订阅导入、分应用代理与后台断连排查", "item": "https:\/\/www.shandianyun.org\/posts\/v2rayng-android-subscription-tutorial\/"}]
     }
   ]
 }
@@ -86,7 +86,7 @@
 <div class="page-viewport article-viewport"><div class="page-scroll article-scroll">
 <main id="main" tabindex="-1" class="shell silu-shell article-shell" data-has-toc="true" data-has-rail="true">
 
-<nav class="breadcrumbs" aria-label="面包屑导航"><ol><li><a href="https://www.shandianyun.org/">闪电云｜机场推荐</a></li><li><span aria-current="page">v2rayNG 安卓教程：订阅导入、VPN 授权与后台断连</span></li></ol></nav>
+<nav class="breadcrumbs" aria-label="面包屑导航"><ol><li><a href="https://www.shandianyun.org/">闪电云｜机场推荐</a></li><li><span aria-current="page">v2rayNG 安卓教程：订阅导入、分应用代理与后台断连排查</span></li></ol></nav>
 
 
 
@@ -103,7 +103,7 @@
 <p>探索更多，连接更多可能</p>
 </div>
 </a></aside>
-<section class="toc silu-article-toc" aria-labelledby="article-toc-heading"><h2 id="article-toc-heading">本篇目录</h2><nav aria-label="本篇目录" tabindex="0"><a class="level-2" href="#heading">安装前先核对来源</a><a class="level-2" href="#heading-1">用订阅分组管理机场配置</a><a class="level-2" href="#-vpn-">选择节点，确认系统 VPN 请求</a><a class="level-2" href="#heading-2">授权之后，做一次实际验证</a><a class="level-2" href="#heading-3">锁屏后断连，怎样有序排查</a><a class="level-2" href="#heading-4">停止、更新与求助</a></nav></section>
+<section class="toc silu-article-toc" aria-labelledby="article-toc-heading"><h2 id="article-toc-heading">本篇目录</h2><nav aria-label="本篇目录" tabindex="0"><a class="level-2" href="#heading">安装前先核对来源</a><a class="level-2" href="#heading-1">用订阅分组管理机场配置</a><a class="level-2" href="#-vpn-">选择节点，确认系统 VPN 请求</a><a class="level-2" href="#heading-2">授权之后，做一次实际验证</a><a class="level-2" href="#v2rayng-">v2rayNG 分应用代理怎么选？绕行模式该勾谁？</a><a class="level-2" href="#heading-3">锁屏后断连，怎样有序排查</a><a class="level-2" href="#heading-4">停止、更新与求助</a></nav></section>
 </aside>
 
 
@@ -111,7 +111,7 @@
 <article data-pagefind-body>
 <header class="article-header">
 <div class="eyebrow" data-pagefind-ignore>文章详情</div>
-<h1 data-pagefind-meta="title">v2rayNG 安卓教程：订阅导入、VPN 授权与后台断连</h1>
+<h1 data-pagefind-meta="title">v2rayNG 安卓教程：订阅导入、分应用代理与后台断连排查</h1>
 <div class="metadata" data-pagefind-ignore><span>闪电云</span><time datetime="2026-10-04T00:25:14&#43;08:00">2026-10-04</time><span><span id="page-views">—</span> 次阅读</span></div>
 <div class="chips" data-pagefind-ignore><a href="https://www.shandianyun.org/categories/proxy-client-tutorials/">客户端教程</a></div>
 </header>
@@ -141,6 +141,31 @@
 <p>状态栏钥匙或 VPN 标识只表明系统 VPN 接口处于活动状态，并不证明节点入口和目标网站都可达。若启动成功但所有请求失败，先检查活动节点、账户、实际网络和错误记录。</p>
 <p>需要完整定位顺序时，按<a href="/posts/airport-connection-failure-checklist/">连接失败六步排查</a>核对。若节点在线但网页打不开，再检查<a href="/posts/airport-dns-fake-ip-ipv6-troubleshooting/">DNS 与 IPv6 路径</a>。</p>
 <p>Wi-Fi 与移动数据的对照会消耗不同的数据额度。测试前确认自己的移动套餐和代理套餐余额，避免持续运行大文件测速。</p>
+<h2 id="v2rayng-">v2rayNG 分应用代理怎么选？绕行模式该勾谁？</h2>
+<p>要让手机上的一部分应用使用 v2rayNG，先在 VPN 模式下打开「分应用代理」，再看「绕行模式」是否开启。同样勾一个应用，两种设置的效果相反。</p>
+<table>
+<thead>
+<tr>
+<th>想实现的效果</th>
+<th>绕行模式</th>
+<th>在应用列表中勾选</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>只有一个浏览器进入 VPN</td>
+<td>关闭</td>
+<td>只勾这个浏览器</td>
+</tr>
+<tr>
+<td>浏览器走普通网络，其他应用进入 VPN</td>
+<td>开启</td>
+<td>勾需要绕过 VPN 的浏览器</td>
+</tr>
+</tbody>
+</table>
+<p>保存后断开并重新启动 v2rayNG，让 Android 用新的应用名单建立连接。用两个不同的浏览器分别打开同一个页面，对照新请求的连接记录。进入 VPN 的请求仍按客户端的路由规则选择出口。若系统启用了「无 VPN 时阻止连接」，被排除的应用可能无法联网，使用工作设备时也要核对管理员设置。</p>
+<p>菜单文字可对照 <a href="https://github.com/2dust/v2rayNG/blob/master/V2rayNG/app/src/main/res/values-zh-rCN/strings.xml">v2rayNG 简体中文界面</a>。名单如何生效，见 <a href="https://developer.android.com/develop/connectivity/vpn#per-app">Android 分应用 VPN 说明</a>。</p>
 <h2 id="heading-3">锁屏后断连，怎样有序排查</h2>
 <p>先在亮屏状态确认连接能稳定工作，再锁屏一段时间后解锁，尝试同一个请求。记录断连是否与锁屏、网络切换或其他 VPN 启动同时发生。</p>
 <table>
@@ -216,7 +241,7 @@
 </div>
 </dialog>
 
-<script id="blog-comments-config" type="application/json">{"comments":true,"likes":true,"locale":"zh-CN","pageKey":"/p/1ee167ba-72e6-4db6-8517-71b7b492b38b/","pageTitle":"v2rayNG 安卓教程：订阅导入、VPN 授权与后台断连","server":"https://upfqpobmiewm.sealosgzg.site","site":"xblog-59dc91c5-f916-4e6e-85f6-b65b5424c786","views":true,"viewsBase":0}</script>
+<script id="blog-comments-config" type="application/json">{"comments":true,"likes":true,"locale":"zh-CN","pageKey":"/p/1ee167ba-72e6-4db6-8517-71b7b492b38b/","pageTitle":"v2rayNG 安卓教程：订阅导入、分应用代理与后台断连排查","server":"https://upfqpobmiewm.sealosgzg.site","site":"xblog-59dc91c5-f916-4e6e-85f6-b65b5424c786","views":true,"viewsBase":0}</script>
 
 </body>
 </html>
