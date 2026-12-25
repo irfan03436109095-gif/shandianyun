@@ -14,19 +14,19 @@
   </url>
   <url>
     <loc>https://www.shandianyun.org/categories/proxy-client-tutorials/</loc>
-    <lastmod>2026-12-19T01:26:54Z</lastmod>
+    <lastmod>2026-12-25T01:32:11Z</lastmod>
   </url>
   <url>
     <loc>https://www.shandianyun.org/categories/proxy-client-tutorials/page/2/</loc>
-    <lastmod>2026-12-19T01:26:54Z</lastmod>
+    <lastmod>2026-12-25T01:32:11Z</lastmod>
   </url>
   <url>
     <loc>https://www.shandianyun.org/categories/proxy-client-tutorials/page/3/</loc>
-    <lastmod>2026-12-19T01:26:54Z</lastmod>
+    <lastmod>2026-12-25T01:32:11Z</lastmod>
   </url>
   <url>
     <loc>https://www.shandianyun.org/categories/proxy-client-tutorials/page/4/</loc>
-    <lastmod>2026-12-19T01:26:49Z</lastmod>
+    <lastmod>2026-12-25T01:32:11Z</lastmod>
   </url>
   <url>
     <loc>https://www.shandianyun.org/categories/risk-observations/</loc>
@@ -222,7 +222,7 @@
   </url>
   <url>
     <loc>https://www.shandianyun.org/posts/iphone-client-cellular-data-subscription-refresh/</loc>
-    <lastmod>2026-12-24T13:10:06Z</lastmod>
+    <lastmod>2026-12-25T01:32:11Z</lastmod>
   </url>
   <url>
     <loc>https://www.shandianyun.org/posts/iphone-client-local-network-permission-first-use-check/</loc>
@@ -231,6 +231,10 @@
   <url>
     <loc>https://www.shandianyun.org/posts/iphone-delete-app-subscription-billing-check/</loc>
     <lastmod>2026-12-05T12:04:12Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.shandianyun.org/posts/iphone-offload-client-reinstall-subscription-check/</loc>
+    <lastmod>2026-12-25T01:32:06Z</lastmod>
   </url>
   <url>
     <loc>https://www.shandianyun.org/posts/iphone-passwords-airport-account-security-alert/</loc>
@@ -282,7 +286,7 @@
   </url>
   <url>
     <loc>https://www.shandianyun.org/posts/subscription-first-flybit-99ba-candidate-guide-202611/</loc>
-    <lastmod>2026-12-24T13:10:15Z</lastmod>
+    <lastmod>2026-12-25T01:32:11Z</lastmod>
   </url>
   <url>
     <loc>https://www.shandianyun.org/posts/subscription-format-core-compatibility/</loc>
@@ -366,19 +370,23 @@
   </url>
   <url>
     <loc>https://www.shandianyun.org/tags/client-config/</loc>
-    <lastmod>2026-12-24T13:10:15Z</lastmod>
+    <lastmod>2026-12-25T01:32:11Z</lastmod>
   </url>
   <url>
     <loc>https://www.shandianyun.org/tags/client-config/page/2/</loc>
-    <lastmod>2026-12-24T13:10:15Z</lastmod>
+    <lastmod>2026-12-25T01:32:11Z</lastmod>
   </url>
   <url>
     <loc>https://www.shandianyun.org/tags/client-config/page/3/</loc>
-    <lastmod>2026-12-24T13:10:15Z</lastmod>
+    <lastmod>2026-12-25T01:32:11Z</lastmod>
   </url>
   <url>
     <loc>https://www.shandianyun.org/tags/client-config/page/4/</loc>
-    <lastmod>2026-12-24T13:10:15Z</lastmod>
+    <lastmod>2026-12-25T01:32:11Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.shandianyun.org/tags/client-config/page/5/</loc>
+    <lastmod>2026-12-25T01:32:06Z</lastmod>
   </url>
   <url>
     <loc>https://www.shandianyun.org/tags/dns/</loc>
@@ -398,35 +406,35 @@
   </url>
   <url>
     <loc>https://www.shandianyun.org/tags/privacy/</loc>
-    <lastmod>2026-12-19T01:26:54Z</lastmod>
+    <lastmod>2026-12-25T01:32:11Z</lastmod>
   </url>
   <url>
     <loc>https://www.shandianyun.org/tags/privacy/page/2/</loc>
-    <lastmod>2026-12-19T01:26:54Z</lastmod>
+    <lastmod>2026-12-25T01:32:11Z</lastmod>
   </url>
   <url>
     <loc>https://www.shandianyun.org/tags/privacy/page/3/</loc>
-    <lastmod>2026-12-19T01:26:54Z</lastmod>
+    <lastmod>2026-12-25T01:32:11Z</lastmod>
   </url>
   <url>
     <loc>https://www.shandianyun.org/tags/privacy/page/4/</loc>
-    <lastmod>2026-12-19T01:26:54Z</lastmod>
+    <lastmod>2026-12-25T01:32:11Z</lastmod>
   </url>
   <url>
     <loc>https://www.shandianyun.org/tags/subscription-management/</loc>
-    <lastmod>2026-12-24T13:10:15Z</lastmod>
+    <lastmod>2026-12-25T01:32:11Z</lastmod>
   </url>
   <url>
     <loc>https://www.shandianyun.org/tags/subscription-management/page/2/</loc>
-    <lastmod>2026-12-24T13:10:15Z</lastmod>
+    <lastmod>2026-12-25T01:32:11Z</lastmod>
   </url>
   <url>
     <loc>https://www.shandianyun.org/tags/subscription-management/page/3/</loc>
-    <lastmod>2026-12-24T13:10:15Z</lastmod>
+    <lastmod>2026-12-25T01:32:11Z</lastmod>
   </url>
   <url>
     <loc>https://www.shandianyun.org/tags/subscription-management/page/4/</loc>
-    <lastmod>2026-12-24T13:10:15Z</lastmod>
+    <lastmod>2026-12-25T01:32:11Z</lastmod>
   </url>
   <url>
     <loc>https://www.shandianyun.org/tags/troubleshooting/</loc>
